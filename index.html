@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de DO (Teste Maker)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Gerador de DO</h1>
+        
+        <div class="control-group">
+            <label for="tipo">Selecione a Geração:</label>
+            <select id="tipo">
+                <option value="3">3ª Geração (Acima de 13.600.002 - Ponderado)</option>
+                <option value="2">2ª Geração (12.075.501 a 13.599.999 - Divisão)</option>
+            </select>
+        </div>
+
+        <button id="btn-gerar">Gerar Número</button>
+
+        <div class="result-box">
+            <div id="resultado" class="result-number">----------</div>
+            <div id="detalhes" class="details">Clique em gerar</div>
+            <button class="copy-btn" id="btn-copiar">Copiar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
